@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T00:42:56.133Z",
-  "acceptedCount": 2656,
-  "publicCandidateCount": 1639,
-  "multiImageCandidateCount": 879,
+  "generatedAt": "2026-12-23T01:10:45.948Z",
+  "acceptedCount": 2660,
+  "publicCandidateCount": 1642,
+  "multiImageCandidateCount": 880,
   "domains": {
     "ichijo.co.jp": {
       "acceptedCount": 138
@@ -20,7 +20,7 @@
       "acceptedCount": 1
     },
     "suumo.jp": {
-      "acceptedCount": 1570
+      "acceptedCount": 1574
     },
     "aidagroup.co.jp": {
       "acceptedCount": 4
